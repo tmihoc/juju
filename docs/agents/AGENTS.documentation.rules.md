@@ -521,18 +521,16 @@ This pattern applies to CLI tools, REPLs, and other interactive tools.
 
 ### Entity Reference Section Naming
 
-Choose section titles that reflect whether you're describing **mutually exclusive alternatives** or **coexisting parts**:
+Choose a heading that names the distinction readers need. Prefer a specific criterion, such as **Model roles** for a section about controller and workload roles. Use **Kinds of \<entity\>** for reader-facing categories when a more specific heading does not fit.
 
-**Use "Types of \<entity\>" or "\<Entity\> taxonomy" when classifying alternatives:**
-- Types of relations: A relation is EITHER peer OR non-peer (mutually exclusive)
-- Types of charms: A charm is EITHER subordinate OR principal (mutually exclusive)
-- Types of secrets: A secret is EITHER a charm secret OR a user secret (mutually exclusive)
+- **Kinds of clouds** groups machine clouds and Kubernetes clouds. In a cloud definition, `type` names the provider, such as `lxd` or `ec2`. Keep the actual names and values of fields, settings and client labels.
+- Name independent criteria separately. **Kinds of charms** can group charms by substrate and by role; a charm can belong to a group under each criterion. Describe categories as exclusive only when the system makes them exclusive.
 
 **Use "\<Entity\> architecture" or "\<Entity\> organization" when describing parts that coexist:**
 - Database architecture: Every deployment has BOTH a controller database AND model databases (coexisting parts)
 - Controller architecture: A controller has components that work together (parts of a whole)
 
-**Rationale:** "Types" implies choosing between alternatives; "architecture" implies understanding how parts fit together. This distinction helps readers understand whether they're selecting from options or learning about a system's structure.
+**Rationale:** These headings tell readers whether they are comparing categories, looking up a named property, or learning how parts fit together.
 
 ### Command Documentation
 
